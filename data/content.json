@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-05",
+  "updated": "2026-12-12",
   "meta": {
     "title": "Awesome Game Modding AI",
     "tagline": "Curated, link-verified AI tooling for modding, asset generation and reverse engineering.",
@@ -285,6 +285,33 @@
           "tags": [
             "skyrim",
             "localization"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Companion AI Stack & Cost Benchmarks",
+      "icon": "🧭",
+      "description": "Engineering benchmarks comparing hosted AI agent/voice platforms and AI search indexing stacks against self-hosted open-source deployments.",
+      "items": [
+        {
+          "name": "ai-agent-automation-pricing-guide",
+          "url": "https://github.com/charetterat/ai-agent-automation-pricing-guide",
+          "what": "2026 cost comparison of hosted multi-model agent workspaces and AI voice studios versus separate subscriptions and self-hosted stacks.",
+          "tags": [
+            "pricing",
+            "ai-agents",
+            "voice-studio"
+          ]
+        },
+        {
+          "name": "ai-search-visibility-seo-stack",
+          "url": "https://github.com/charetterat/ai-search-visibility-seo-stack",
+          "what": "Architecture and cost breakdown for tracking brand citations across ChatGPT, Perplexity, and Google AI Overviews vs open-source RAG crawlers.",
+          "tags": [
+            "ai-search",
+            "geo",
+            "rag"
           ]
         }
       ]
