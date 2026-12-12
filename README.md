@@ -25,7 +25,6 @@ Frameworks, CLIs and MCP servers that give an AI agent the tools to inspect, dec
 | [universal-modder](https://github.com/rehan-remade/universal-modder) | Skills, tools and MCP that let Claude Code mod almost any PC game: recon, reverse engineering, art, 3D and audio. | `modding`, `llm`, `mcp` |
 | [game-changer](https://github.com/Fixed-Seed/game-changer) | The AI game-modding toolkit from Fixed Seed: agent skills, the fsgc CLI, an MCP server and a knowledge base. | `modding`, `llm`, `mcp` |
 | [modmixer](https://github.com/lebek/modmixer) | Desktop app that decompiles and indexes your game, then gives a coding LLM the tools to build and test mods. | `modding`, `llm`, `desktop` |
-| [Passthrough-Mod-Forge](https://github.com/TileTrackWarehouse/Passthrough-Mod-Forge) | AI-powered forge for passthrough mods and dual-game runtimes, including AI asset generation. | `modding`, `reverse-engineering` |
 | [re-engine-mcp](https://github.com/praydog/re-engine-mcp) | MCP server that gives AI agents live access to any running RE Engine game through REFramework. | `mcp`, `modding`, `re-engine` |
 
 ## 🎨 Asset Generation
@@ -90,7 +89,7 @@ Engineering benchmarks comparing hosted AI agent/voice platforms and AI search i
 
 ## About this list
 
-- **28** entries across **6** sections.
+- **27** entries across **6** sections.
 - Compiled from public sources; every linked project carries its own license.
 - Last updated: **2026-12-12**.
 - Data lives in `data/content.json` — this README is generated, do not edit by hand.
