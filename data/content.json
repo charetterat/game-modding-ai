@@ -44,15 +44,6 @@
           ]
         },
         {
-          "name": "Passthrough-Mod-Forge",
-          "url": "https://github.com/TileTrackWarehouse/Passthrough-Mod-Forge",
-          "what": "AI-powered forge for passthrough mods and dual-game runtimes, including AI asset generation.",
-          "tags": [
-            "modding",
-            "reverse-engineering"
-          ]
-        },
-        {
           "name": "re-engine-mcp",
           "url": "https://github.com/praydog/re-engine-mcp",
           "what": "MCP server that gives AI agents live access to any running RE Engine game through REFramework.",
