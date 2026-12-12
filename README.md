@@ -1,4 +1,4 @@
-# Awesome Game Modding AI (updated 2026-11-05)
+# Awesome Game Modding AI (updated 2026-12-12)
 
 > Curated, link-verified AI tooling for modding, asset generation and reverse engineering.
 
@@ -14,6 +14,7 @@ AI has moved into game modding from both ends: LLM agents that read a game's int
 - [🎙️ NPCs, Voice and Audio](#npcs-voice-and-audio)
 - [🔍 Decompilation and Reverse Engineering](#decompilation-and-reverse-engineering)
 - [🌍 Localization and Translation](#localization-and-translation)
+- [🧭 Companion AI Stack & Cost Benchmarks](#companion-ai-stack--cost-benchmarks)
 
 ## 🧩 AI Modding Frameworks
 
@@ -76,13 +77,22 @@ Tools that extract a game's or a mod's text and translate it, often using local 
 | [UnityGameTranslator](https://github.com/djethino/UnityGameTranslator) | Universal Unity game translation using local AI models, with community sharing of improvements. | `unity`, `translation` |
 | [NIM-Translator](https://github.com/YD525/NIM-Translator) | Free open-source tool for Skyrim mod localization, supporting PEX, ESM and ESP files. | `skyrim`, `localization` |
 
+## 🧭 Companion AI Stack & Cost Benchmarks
+
+Engineering benchmarks comparing hosted AI agent/voice platforms and AI search indexing stacks against self-hosted open-source deployments.
+
+| Project | What it is | Tags |
+|---|---|---|
+| [ai-agent-automation-pricing-guide](https://github.com/charetterat/ai-agent-automation-pricing-guide) | 2026 cost comparison of hosted multi-model agent workspaces and AI voice studios versus separate subscriptions and self-hosted stacks. | `pricing`, `ai-agents`, `voice-studio` |
+| [ai-search-visibility-seo-stack](https://github.com/charetterat/ai-search-visibility-seo-stack) | Architecture and cost breakdown for tracking brand citations across ChatGPT, Perplexity, and Google AI Overviews vs open-source RAG crawlers. | `ai-search`, `geo`, `rag` |
+
 ---
 
 ## About this list
 
-- **26** entries across **5** sections.
+- **28** entries across **6** sections.
 - Compiled from public sources; every linked project carries its own license.
-- Last updated: **2026-11-05**.
+- Last updated: **2026-12-12**.
 - Data lives in `data/content.json` — this README is generated, do not edit by hand.
 
 ## License
